@@ -39,7 +39,7 @@ cd etl-python-ia
 
 pip install pandas google-generativeai
 
-python etl_generative_ai_livros.py
+python ETL-bootcamp.ipynb
 ```
 Um arquivo livros_transformados_ia.csv será gerado com os dados enriquecidos.
 
