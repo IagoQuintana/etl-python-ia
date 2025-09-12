@@ -44,4 +44,4 @@ python ETL-bootcamp.ipynb
 Um arquivo livros_transformados_ia.csv será gerado com os dados enriquecidos.
 
 Autor
-Iago Quintana ([Seu perfil no GitHub](https://github.com/IagoQuintana))
+Iago Quintana (https://github.com/IagoQuintana)
